@@ -17,7 +17,7 @@ from . import checklist, comandos, dados, decidir, horas, placar, preparo
 
 
 def main(argv=None) -> int:
-    ap = argparse.ArgumentParser(prog="python3 -m skydive", description="Kit Skydive (INEMA)")
+    ap = argparse.ArgumentParser(prog="python3 -m skydive", description="Kit Skydive (ARCKHÉ AI)")
     ap.add_argument("--json", action="store_true", help="saída em JSON")
     sub = ap.add_subparsers(dest="cmd", required=True)
 

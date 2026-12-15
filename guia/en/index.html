@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Skydive will change everything again: what it is and a kit to help you use it</title>
 <meta name="description" content="Skydive in ChatGPT for Mac sees your screen live and clicks while you talk. The free kit estimates the hours, helps you choose between Skydive and code, and checks the prompt.">
 <meta property="og:title" content="Skydive will change everything again: ChatGPT sees your screen and clicks while you talk">
-<meta property="og:description" content="Find out what Skydive is, its biggest benefit, and where it has limits. Get the free kit at inema.club.">
-<meta property="og:image" content="https://inematds.github.io/skydive/guia/assets/banner-en.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/skydive/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/skydive/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/skydive/guia/es/">
+<meta property="og:description" content="Find out what Skydive is, its biggest benefit, and where it has limits. Get the free kit at arckhe.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-skydive/guia/assets/banner-en.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-skydive/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-skydive/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-skydive/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -18,18 +19,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -54,7 +55,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -67,11 +68,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -183,7 +184,7 @@
   .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
   .msgs{display:grid;gap:10px;margin-top:6px}
   .msg{background:#1f2c33;color:#e9edef;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:.97rem;max-width:30em}
-  .msg u{color:#53bdeb;text-decoration:underline}
+  .msg u{color:#697B93;text-decoration:underline}
   .lista{list-style:none;margin:0;padding:0}
   .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
   .lista li:first-child{border-top:none}
@@ -240,7 +241,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -288,7 +289,7 @@
 .c-placar .barra{display:grid;grid-template-columns:6.5em 1fr 1.6em;align-items:center;gap:8px;margin:6px 0;font-size:.85rem}
 .c-placar .barra b{font:700 .8rem Sora,sans-serif}
 .c-placar .barra i{display:block;height:14px;border-radius:6px;width:calc(var(--n) * 16%);background:var(--mut)}
-.c-placar .barra.ok i{background:#22c55e}.c-placar .barra.aj i{background:var(--amb)}.c-placar .barra.le i{background:#38bdf8}
+.c-placar .barra.ok i{background:#22c55e}.c-placar .barra.aj i{background:var(--amb)}.c-placar .barra.le i{background:#697B93}
 .c-placar .barra.fa i{background:#ef4444}.c-placar .barra.nf i{background:var(--line)}
 .c-placar .barra em{font-style:normal;font:700 .85rem Sora,sans-serif}
 .scan .lbl{margin:0 0 6px;font:600 .8rem Inter,sans-serif;color:var(--mut)}
@@ -325,9 +326,7 @@ body.light .c-checa .achado b{color:#b91c1c}
   <span class="marca">
     <a class="logo" href="#top">🪂 Skydive Kit</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Sections"><a href="#jeitos">The 6 parts</a><a href="#importantes">Questions</a><a href="#comecar">In practice</a><a href="#prova">Measured</a></nav>
   <span class="lang" aria-label="Language"><a href="../">PT</a><a class="on" aria-current="true" href="./">EN</a><a href="../es/">ES</a></span>
@@ -669,13 +668,13 @@ body.light .c-checa .achado b{color:#b91c1c}
 <button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copy the prompt</span></button>
 </div>
-<pre id="pedidoTxt">Read the https://github.com/inematds/skydive repository, including the README and the skydive folder. Explain in plain English what the kit does and what it doesn't do. Wait for me to say yes before you install or change anything. Once I say yes, download the kit into a folder of my own, run the tests, and show me that they passed. Then ask which ChatGPT plan I have, how many hours per day I plan to use Skydive, and how many days per week. Tell me how much of my weekly allowance that would use. For each task I describe, ask me the five questions from the decision tool. Tell me whether Skydive should handle it, whether it should be done with code, or whether I should do it myself. Use the kit to check the prompt I plan to say out loud. Finally, show me the ready-to-use prompts for that type of task, the kit's checklist, and the scorecard of what worked in the published demos.</pre>
+<pre id="pedidoTxt">Read the https://github.com/linnoff88-dev/arckhe-skydive repository, including the README and the skydive folder. Explain in plain English what the kit does and what it doesn't do. Wait for me to say yes before you install or change anything. Once I say yes, download the kit into a folder of my own, run the tests, and show me that they passed. Then ask which ChatGPT plan I have, how many hours per day I plan to use Skydive, and how many days per week. Tell me how much of my weekly allowance that would use. For each task I describe, ask me the five questions from the decision tool. Tell me whether Skydive should handle it, whether it should be done with code, or whether I should do it myself. Use the kit to check the prompt I plan to say out loud. Finally, show me the ready-to-use prompts for that type of task, the kit's checklist, and the scorecard of what worked in the published demos.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
 <div class="bloco"><h3>Just curious how it works?</h3><p class="mut">This page gives you what you need without installing anything. You'll find the Skydive numbers in the <a href="https://openai.com/index/meet-skydive/" target="_blank" rel="noopener">OpenAI announcement</a>.</p></div>
-<div class="bloco"><h3>Where can I download it?</h3><p class="mut">The kit comes as a folder of Python files and has no installer. Find it at <a href="https://github.com/inematds/skydive" target="_blank" rel="noopener">github.com/inematds/skydive</a>.</p></div>
-<div class="bloco"><h3>Are you technical?</h3><p class="mut">The commands and files are in the <a href="https://github.com/inematds/skydive/blob/main/README.en.md" target="_blank" rel="noopener">README</a>. To build it from scratch, see the <a href="https://github.com/inematds/skydive/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+<div class="bloco"><h3>Where can I download it?</h3><p class="mut">The kit comes as a folder of Python files and has no installer. Find it at <a href="https://github.com/linnoff88-dev/arckhe-skydive" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-skydive</a>.</p></div>
+<div class="bloco"><h3>Are you technical?</h3><p class="mut">The commands and files are in the <a href="https://github.com/linnoff88-dev/arckhe-skydive/blob/main/README.en.md" target="_blank" rel="noopener">README</a>. To build it from scratch, see the <a href="https://github.com/linnoff88-dev/arckhe-skydive/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a>.</p></div>
 </div>
 </div></div></section>
 
@@ -718,18 +717,18 @@ body.light .c-checa .achado b{color:#b91c1c}
 
 <section class="fecho"><div class="wrap">
 <h2>What everyday task would you let Skydive do while you watch?</h2>
-<p>This kit is free at inema.club, right on the web. It includes the calculator, decision tool, prompt check, ready-to-use prompts, checklist, and scorecard. OpenAI’s Skydive requires a paid plan.</p>
+<p>This kit is free at arckhe, right on the web. It includes the calculator, decision tool, prompt check, ready-to-use prompts, checklist, and scorecard. OpenAI’s Skydive requires a paid plan.</p>
 <div class="cta"><a class="btn" href="#comecar">Copy the prompt and get started</a></div>
-<p class="tresv"><a href="https://github.com/inematds/skydive/blob/main/README.en.md" target="_blank" rel="noopener">Commands (README)</a><a href="https://github.com/inematds/skydive/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Build from scratch (playbook)</a><a href="https://github.com/inematds/skydive" target="_blank" rel="noopener">The kit on GitHub</a></p>
+<p class="tresv"><a href="https://github.com/linnoff88-dev/arckhe-skydive/blob/main/README.en.md" target="_blank" rel="noopener">Commands (README)</a><a href="https://github.com/linnoff88-dev/arckhe-skydive/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Build from scratch (playbook)</a><a href="https://github.com/linnoff88-dev/arckhe-skydive" target="_blank" rel="noopener">The kit on GitHub</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Footer">
-    <span>Skydive Kit · an INEMA kit</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/skydive" target="_blank" rel="noopener">GitHub</a>
+    <span>Skydive Kit · an ARCKHÉ AI kit</span>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-skydive" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Light theme</button>
 </div></footer>

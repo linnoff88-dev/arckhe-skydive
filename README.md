@@ -1,6 +1,6 @@
 # 🪂 Skydive vai mudar tudo novamente — o kit para usar bem
 
-[![Skydive vai mudar tudo novamente](guia/assets/banner.jpg)](https://inematds.github.io/skydive/guia/)
+[![Skydive vai mudar tudo novamente](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-skydive/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,20 +10,20 @@ O Skydive é um modo novo do ChatGPT para Mac, lançado pela OpenAI em 14/12/202
 
 ## 📖 Guia de uso
 
-Guia completo (o que é, o maior ganho, os limites e o kit): **https://inematds.github.io/skydive/guia/**
+Guia completo (o que é, o maior ganho, os limites e o kit): **https://linnoff88-dev.github.io/arckhe-skydive/guia/**
 
 Construir do zero: [PLAYBOOK.md](PLAYBOOK.md)
 
 ## Pedido para colar na sua IA (Claude Code ou Codex)
 
 ```text
-Leia o repositório https://github.com/inematds/skydive (o README e a pasta skydive). Me explique em linguagem simples o que o kit faz e o que ele não faz. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit numa pasta minha, rode os testes e me mostre que passaram. Depois me pergunte o meu plano do ChatGPT e quantas horas por dia, em quantos dias da semana, eu pretendo usar o Skydive, e me diga quanto da franquia da semana isso gasta. Para cada tarefa que eu contar, me faça as cinco perguntas do decisor, diga se ela vai para o Skydive, para código ou para mim, e confira com o kit o pedido que eu pretendo falar. No fim, me mostre os pedidos prontos do tema da tarefa, a lista de preparo do kit e o placar do que já funcionou nas demonstrações publicadas.
+Leia o repositório https://github.com/linnoff88-dev/arckhe-skydive (o README e a pasta skydive). Me explique em linguagem simples o que o kit faz e o que ele não faz. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit numa pasta minha, rode os testes e me mostre que passaram. Depois me pergunte o meu plano do ChatGPT e quantas horas por dia, em quantos dias da semana, eu pretendo usar o Skydive, e me diga quanto da franquia da semana isso gasta. Para cada tarefa que eu contar, me faça as cinco perguntas do decisor, diga se ela vai para o Skydive, para código ou para mim, e confira com o kit o pedido que eu pretendo falar. No fim, me mostre os pedidos prontos do tema da tarefa, a lista de preparo do kit e o placar do que já funcionou nas demonstrações publicadas.
 ```
 
 ## Usar sem instalar e onde baixar
 
-- **Quer só entender, sem instalar?** O [guia](https://inematds.github.io/skydive/guia/) traz os números e os limites. Fonte: [anúncio da OpenAI](https://openai.com/index/meet-skydive/).
-- **Onde baixar?** Não há instalador: o kit é uma pasta de arquivos Python. Repositório: **https://github.com/inematds/skydive**
+- **Quer só entender, sem instalar?** O [guia](https://linnoff88-dev.github.io/arckhe-skydive/guia/) traz os números e os limites. Fonte: [anúncio da OpenAI](https://openai.com/index/meet-skydive/).
+- **Onde baixar?** Não há instalador: o kit é uma pasta de arquivos Python. Repositório: **https://github.com/linnoff88-dev/arckhe-skydive**
 
 ## O processo, do início ao fim (10 passos)
 
@@ -32,7 +32,7 @@ Leia o repositório https://github.com/inematds/skydive (o README e a pasta skyd
 | # | Passo | Comando / o que acontece | Quem |
 |---|---|---|---|
 | 1 | Pedido | cola o pedido acima no Claude Code ou no Codex e diz sim | 🧠 |
-| 2 | Baixar | `git clone https://github.com/inematds/skydive && cd skydive` | 🤖 |
+| 2 | Baixar | `git clone https://github.com/linnoff88-dev/arckhe-skydive && cd skydive` | 🤖 |
 | 3 | Testes | `python3 -m unittest discover -s testes -t .` → `Ran 29 tests … OK` | ⚙️ |
 | 4 | Horas | `python3 -m skydive horas --plano pro100 --horas-dia 1 --dias 5` → quanto da franquia da semana o uso gasta (no Pro 500, `--velocidade fastest`) | ⚙️ |
 | 5 | Decidir | `python3 -m skydive decidir --so-tela --sensivel` → Skydive, código ou você, com os cuidados | ⚙️ |
@@ -102,4 +102,4 @@ Anúncio [Meet Skydive](https://openai.com/index/meet-skydive/) da OpenAI e o po
 
 ## Licença
 
-MIT. Kit do [INEMA.CLUB](https://inema.club).
+MIT. Kit do [ARCKHÉ AI](https://arckhe).

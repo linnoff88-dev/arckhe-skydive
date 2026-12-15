@@ -1,6 +1,6 @@
 # CLAUDE.md — skydive (kit para usar o Skydive do ChatGPT)
 
-- Repo `inematds/skydive` (público); autor de commit `inematds <inematds@gmail.com>`.
+- Repo `linnoff88-dev/skydive` (público); autor de commit `linnoff88-dev <linnoff88-dev@gmail.com>`.
 - Kit em Python puro, só biblioteca padrão, sem rede e sem IA. Testes: `python3 -m unittest discover -s testes -t .` (29).
 - Todo número do Skydive mora em `skydive/dados.py`, com a fonte. Só entra o que a OpenAI (ou imprensa citando a
   OpenAI) publicou; o resto fica `None`/ausente. Velocidade (17×, 26×, OSWorld) é "segundo a OpenAI, teste interno".

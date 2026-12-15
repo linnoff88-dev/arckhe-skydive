@@ -1,6 +1,6 @@
 # PLAYBOOK — Kit Skydive, da pasta vazia ao kit funcionando
 
-**🇧🇷 Português** · [README](README.md) · [Guia](https://inematds.github.io/skydive/guia/)
+**🇧🇷 Português** · [README](README.md) · [Guia](https://linnoff88-dev.github.io/arckhe-skydive/guia/)
 
 ## 1. O que você vai construir
 
@@ -73,7 +73,7 @@ skydive/                  a pasta do projeto
 - **Quem faz:** 🧠 você (ou 🤖 a sua IA).
 
 ```bash
-mkdir -p ~/projetos/skydive/skydive ~/projetos/skydive/testes
+mkdir -p ~/projetos/arckhe-skydive/skydive ~/projetos/arckhe-skydive/testes
 cd ~/projetos/skydive
 touch testes/__init__.py
 ```
@@ -150,7 +150,7 @@ SEGURANCA_OFICIAL = [
 
 ```python
 # arquivo: skydive/__init__.py
-"""Kit Skydive (INEMA): calculadora de franquia, decisão tela × código, checagem de riscos e pedidos prontos."""
+"""Kit Skydive (ARCKHÉ AI): calculadora de franquia, decisão tela × código, checagem de riscos e pedidos prontos."""
 
 __version__ = "1.1.0"
 ```
@@ -606,7 +606,7 @@ from . import checklist, comandos, dados, decidir, horas, placar, preparo
 
 
 def main(argv=None) -> int:
-    ap = argparse.ArgumentParser(prog="python3 -m skydive", description="Kit Skydive (INEMA)")
+    ap = argparse.ArgumentParser(prog="python3 -m skydive", description="Kit Skydive (ARCKHÉ AI)")
     ap.add_argument("--json", action="store_true", help="saída em JSON")
     sub = ap.add_subparsers(dest="cmd", required=True)
 
@@ -691,8 +691,8 @@ class Cli(unittest.TestCase):
 ```
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/inematds/skydive/main/testes/test_kit.py -o testes/test_kit.py
-curl -fsSL https://raw.githubusercontent.com/inematds/skydive/main/testes/test_v11.py -o testes/test_v11.py
+curl -fsSL https://raw.githubusercontent.com/linnoff88-dev/arckhe-skydive/main/testes/test_kit.py -o testes/test_kit.py
+curl -fsSL https://raw.githubusercontent.com/linnoff88-dev/arckhe-skydive/main/testes/test_v11.py -o testes/test_v11.py
 python3 -m unittest discover -s testes -t .
 ```
 

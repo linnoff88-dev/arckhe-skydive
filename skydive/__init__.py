@@ -1,3 +1,3 @@
-"""Kit Skydive (INEMA): calculadora de franquia, decisão tela × código, checagem de riscos e pedidos prontos."""
+"""Kit Skydive (ARCKHÉ AI): calculadora de franquia, decisão tela × código, checagem de riscos e pedidos prontos."""
 
 __version__ = "1.1.0"

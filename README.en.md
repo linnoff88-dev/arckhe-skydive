@@ -1,6 +1,6 @@
 # 🪂 Skydive will change everything again — the kit to help you use it well
 
-[![Skydive will change everything again](guia/assets/banner-en.jpg)](https://inematds.github.io/skydive/guia/en/)
+[![Skydive will change everything again](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-skydive/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,20 +10,20 @@ Skydive is a new mode in ChatGPT for Mac that OpenAI launched on December 14, 20
 
 ## 📖 User guide
 
-The full guide covers what Skydive is, where it saves the most time, its limits, and how to use the kit. **https://inematds.github.io/skydive/guia/en/**
+The full guide covers what Skydive is, where it saves the most time, its limits, and how to use the kit. **https://linnoff88-dev.github.io/arckhe-skydive/guia/en/**
 
 To build it from scratch, see [PLAYBOOK.md](PLAYBOOK.md) (in Portuguese).
 
 ## Prompt to paste into your AI (Claude Code or Codex)
 
 ```text
-Read the repository at https://github.com/inematds/skydive, including the README and the skydive folder. Explain in plain language what the kit does and what it doesn’t do. Don’t install or change anything until I say yes. Once I say yes, download the kit into a folder of mine, run the tests, and show me that they passed. Then ask which ChatGPT plan I have, how many hours per day I plan to use Skydive, and how many days per week, and tell me how much of my weekly allowance that would use. For each task I describe, ask me the five questions from the decision tool, tell me whether it should go to Skydive, to code, or to me, and use the kit to check the prompt I plan to say. At the end, show me the ready-to-use prompts for the task’s topic, the kit’s checklist, and the scorecard showing what has worked in the published demos.
+Read the repository at https://github.com/linnoff88-dev/arckhe-skydive, including the README and the skydive folder. Explain in plain language what the kit does and what it doesn’t do. Don’t install or change anything until I say yes. Once I say yes, download the kit into a folder of mine, run the tests, and show me that they passed. Then ask which ChatGPT plan I have, how many hours per day I plan to use Skydive, and how many days per week, and tell me how much of my weekly allowance that would use. For each task I describe, ask me the five questions from the decision tool, tell me whether it should go to Skydive, to code, or to me, and use the kit to check the prompt I plan to say. At the end, show me the ready-to-use prompts for the task’s topic, the kit’s checklist, and the scorecard showing what has worked in the published demos.
 ```
 
 ## How to use it without installing and where to download it
 
-- **Just want to see how it works without installing anything?** The [guide](https://inematds.github.io/skydive/guia/en/) covers the numbers and limits. See the [OpenAI announcement](https://openai.com/index/meet-skydive/) for the source.
-- **Where can I download it?** The kit is a folder of Python files and has no installer. Get it from the repository at **https://github.com/inematds/skydive**
+- **Just want to see how it works without installing anything?** The [guide](https://linnoff88-dev.github.io/arckhe-skydive/guia/en/) covers the numbers and limits. See the [OpenAI announcement](https://openai.com/index/meet-skydive/) for the source.
+- **Where can I download it?** The kit is a folder of Python files and has no installer. Get it from the repository at **https://github.com/linnoff88-dev/arckhe-skydive**
 
 ## The process from start to finish (10 steps)
 
@@ -32,7 +32,7 @@ Read the repository at https://github.com/inematds/skydive, including the README
 | # | Step | Command / what happens | Who |
 |---|---|---|---|
 | 1 | Prompt | Paste the prompt above into Claude Code or Codex and say yes | 🧠 |
-| 2 | Download | `git clone https://github.com/inematds/skydive && cd skydive` | 🤖 |
+| 2 | Download | `git clone https://github.com/linnoff88-dev/arckhe-skydive && cd skydive` | 🤖 |
 | 3 | Run tests | `python3 -m unittest discover -s testes -t .` → `Ran 29 tests … OK` | ⚙️ |
 | 4 | Calculate hours | `python3 -m skydive horas --plano pro100 --horas-dia 1 --dias 5` → how much of the weekly allowance you’ll use (on Pro 500, use `--velocidade fastest`) | ⚙️ |
 | 5 | Decide | `python3 -m skydive decidir --so-tela --sensivel` → Skydive, code, or you, with precautions | ⚙️ |
@@ -102,4 +102,4 @@ The sources are OpenAI’s [Meet Skydive](https://openai.com/index/meet-skydive/
 
 ## License
 
-MIT. A kit from [INEMA.CLUB](https://inema.club).
+MIT. A kit from [ARCKHÉ AI](https://arckhe).
